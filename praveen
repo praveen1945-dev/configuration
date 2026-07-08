@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <div id=container>
+        <div id="profilepic">
+          <img src="https://s.ndtvimg.com/images/entities/300/rohit-sharma-857.png" alt="" />
+          <P>rohit</p>
+          <p>crickter</p>
+          <div id="profiledetail">
+
+          <P>Name:Rohit</p>
+          <p>age:39</p>
+          <p>email:rohit45@gmail.com</p>
+          </div>
+        </div>
+      </div>
+  </body>
+</html>
+#container{
+  height:300px;
+  width:auto;
+  border:2px solid;
+  display:flex;
+  border-radius:10px;
+  background-color:linear-gradient(to right, blue,pink);
+}
+#profilepic{
+  height:200px;
+  width:140px;
+  border:2px solid;
+  margin-left:25px;
+  margin-top:15px;
+  border-radius:15px;
+  text-align:center;
+  background:white;
+}
+#profiledetail{
+  height:550px;
+  width:240px;
+  border:2px solid;
+  margin-left:25px;
+  margin-top:15px;
+  border-radius:15px;
+  text-align:center;
+  background:white;
+}
+img{
+  height:100px;
+}
